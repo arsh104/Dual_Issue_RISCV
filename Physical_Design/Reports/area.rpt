@@ -1,0 +1,7 @@
+    Hinst Name       Module Name          Inst Count           Total Area
+----------------------------------------------------------------------
+rv32_pipelined                                 27110           111779.280
+  u_alu_dec0         alu_decoder                   9               19.800
+  u_alu_dec1         alu_decoder_1396              9               19.440
+  u_dmem             data_mem_N100              9133            38561.760
+  u_imem             instr_mem_N100              114              333.360
